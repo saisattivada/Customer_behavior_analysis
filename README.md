@@ -6,8 +6,9 @@ This project analyzes customer shopping behavior to understand purchasing patter
 
 ## Dashboard Preview
 
+<img width="1371" height="772" alt="image" src="https://github.com/user-attachments/assets/22641251-a4ef-4a01-873a-80bf3628df1d" />
 
-<img width="1382" height="781" alt="image" src="https://github.com/user-attachments/assets/4630ff14-f661-4962-b43e-cedbfab83270" />
+
 
 
 The Power BI dashboard summarizes customer behavior using metric cards, category and age-group comparisons, and interactive filters.
