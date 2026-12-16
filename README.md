@@ -1,4 +1,4 @@
-# Consumer Shopping Behavior Analysis
+# Customer Shopping Behavior Analysis
 
 ## Project Overview
 
@@ -120,5 +120,5 @@ This project demonstrates an end-to-end data analysis workflow, from data explor
 
 ---
 
-**Project:** Consumer Shopping Behavior Analysis  
+**Project:** Customer Shopping Behavior Analysis  
 **Tools:** Python | Pandas | MySQL | SQLAlchemy | PyMySQL | Power BI
